@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+logs/
+data/tmp/
+data/new-items.json
+data/draft.json

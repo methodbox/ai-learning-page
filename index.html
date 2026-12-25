@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>AI learning page</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e4002b'/%3E%3Cpath d='M9 17l5 5 9-12' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="page/icon.png">
+<meta name="apple-mobile-web-app-title" content="AI learning">
+<link rel="stylesheet" href="page/style.css">
+<script>
+// Set the theme before the page shows, so that it does not flash.
+{
+  let look = null;
+  try { look = localStorage.getItem("look"); } catch {}
+  document.documentElement.dataset.look = look ?? (matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "standard");
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="in bar">
+    <nav class="days" aria-label="Editions">
+      <button type="button" id="older" aria-label="Older edition">&larr;</button>
+      <span id="day" aria-live="polite">AI learning page</span>
+      <button type="button" id="newer" aria-label="Newer edition">&rarr;</button>
+    </nav>
+    <div class="look" role="group" aria-label="Reading theme">
+      <button type="button" value="standard">Standard</button>
+      <button type="button" value="warm">Warm</button>
+      <button type="button" value="night">Night</button>
+    </div>
+  </div>
+</header>
+<main id="page"></main>
+<noscript><p class="in">This page needs JavaScript.</p></noscript>
+<script src="editions/index.js"></script>
+<script src="page/app.js"></script>
+</body>
+</html>

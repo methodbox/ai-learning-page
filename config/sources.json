@@ -1,0 +1,60 @@
+{
+  "limits": {
+    "maxAgeDays": 90,
+    "minVideoMinutes": 5,
+    "maxVideoMinutes": 30,
+    "preferredVideoMinutes": 15,
+    "maxArticleMinutes": 10,
+    "maxTutorialMinutes": 60,
+    "wordsPerMinute": 240,
+    "maxPagesPerSource": 100
+  },
+  "channels": [
+    { "name": "AI Engineer", "handle": "@aiDotEngineer" },
+    { "name": "Matt Pocock", "handle": "@mattpocockuk" },
+    { "name": "Dave Ebbelaar", "handle": "@daveebbelaar" },
+    { "name": "Sam Witteveen", "handle": "@samwitteveenai" },
+    { "name": "Sebastian Raschka", "handle": "@SebastianRaschka" },
+    { "name": "IndyDevDan", "handle": "@indydevdan" },
+    { "name": "Cole Medin", "handle": "@ColeMedin" },
+    { "name": "Jean Lee", "handle": "@exaltitude", "subscribed": true },
+    { "name": "AI Edge", "handle": "@AIEdgeHQ", "subscribed": true },
+    { "name": "Dan Martell", "handle": "@danmartell", "subscribed": true, "trusted": true },
+    { "name": "Hugging Face", "handle": "@HuggingFace", "vendor": true },
+    { "name": "Anthropic", "handle": "@anthropic-ai", "vendor": true }
+  ],
+  "sites": [
+    { "name": "Simon Willison", "site": "https://simonwillison.net/", "feeds": ["https://simonwillison.net/atom/entries/"], "author": "Simon Willison" },
+    { "name": "Hamel Husain", "site": "https://hamel.dev/", "feeds": ["https://hamel.dev/index.xml"], "author": "Hamel Husain" },
+    { "name": "Eugene Yan", "site": "https://eugeneyan.com/writing/", "feeds": ["https://eugeneyan.com/rss/"], "author": "Eugene Yan" },
+    { "name": "Shreya Shankar", "site": "https://www.sh-reya.com/blog/", "feeds": ["https://www.sh-reya.com/rss.xml"], "author": "Shreya Shankar" },
+    { "name": "Sebastian Raschka", "site": "https://sebastianraschka.com/blog/", "feeds": ["https://magazine.sebastianraschka.com/feed"], "author": "Sebastian Raschka" },
+    { "name": "Chip Huyen", "site": "https://huyenchip.com/blog/", "feeds": ["https://huyenchip.com/feed.xml"], "author": "Chip Huyen" },
+    { "name": "Armin Ronacher", "site": "https://lucumr.pocoo.org/", "feeds": ["https://lucumr.pocoo.org/feed.atom"], "author": "Armin Ronacher" },
+    { "name": "Vicki Boykis", "site": "https://vickiboykis.com/", "feeds": ["https://vickiboykis.com/index.xml"], "author": "Vicki Boykis" },
+    { "name": "Max Woolf", "site": "https://minimaxir.com/", "feeds": ["https://minimaxir.com/index.xml"], "author": "Max Woolf" },
+    { "name": "Mitchell Hashimoto", "site": "https://mitchellh.com/writing", "feeds": ["https://mitchellh.com/feed.xml"], "author": "Mitchell Hashimoto" },
+    { "name": "Jean Lee", "site": "https://exaltitude.substack.com/", "feeds": ["https://exaltitude.substack.com/feed"], "author": "Jean Lee" },
+    { "name": "freeCodeCamp", "site": "https://www.freecodecamp.org/news/", "feeds": [
+      "https://www.freecodecamp.org/news/tag/ai/rss/", "https://www.freecodecamp.org/news/tag/ai-agents/rss/", "https://www.freecodecamp.org/news/tag/ai-agent/rss/",
+      "https://www.freecodecamp.org/news/tag/llm/rss/", "https://www.freecodecamp.org/news/tag/mcp/rss/", "https://www.freecodecamp.org/news/tag/claude/rss/", "https://www.freecodecamp.org/news/tag/claudeai/rss/"
+    ] },
+    { "name": "Hugging Face", "site": "https://huggingface.co/blog", "feeds": ["https://huggingface.co/blog/feed.xml"], "vendor": true },
+    { "name": "LangChain", "site": "https://www.langchain.com/blog", "feeds": ["https://www.langchain.com/blog/rss.xml"], "vendor": true },
+    { "name": "Stripe Dev", "site": "https://stripe.dev/blog", "feeds": ["https://stripe.dev/blog/feed"], "vendor": true },
+    { "name": "Cloudflare", "site": "https://blog.cloudflare.com/tag/workers-ai/", "feeds": ["https://blog.cloudflare.com/tag/workers-ai/rss/"], "vendor": true },
+    { "name": "Modal", "site": "https://modal.com/blog", "feeds": ["https://modal.com/blog/atom.xml"], "vendor": true }
+  ],
+  "hackerNews": {
+    "minPoints": 50,
+    "searches": ["LLM", "AI agents", "coding agent", "Claude", "prompt", "evals", "RAG", "MCP server", "embeddings"],
+    "blockedHosts": ["github.com", "youtube.com", "youtu.be", "x.com", "twitter.com", "arxiv.org", "reddit.com", "linkedin.com", "nytimes.com", "wsj.com", "washingtonpost.com", "bloomberg.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "cnn.com", "cnbc.com", "theguardian.com", "ft.com", "forbes.com", "businessinsider.com", "theverge.com", "techcrunch.com", "wired.com", "axios.com", "theatlantic.com", "economist.com", "404media.co", "theinformation.com", "fortune.com", "npr.org", "politico.com", "time.com", "latimes.com", "foxnews.com", "nbcnews.com", "engadget.com", "gizmodo.com", "zdnet.com", "venturebeat.com", "cbsnews.com", "cbc.ca", "futurism.com", "247wallst.com", "tomshardware.com", "stanforddaily.com", "krebsonsecurity.com", "europeanbusinessmagazine.com", "xda-developers.com", "thedrive.com", "en.ara.cat", "defence24.com", "kenklippenstein.com", "thecivilian.co.nz", "the-decoder.com", "tangled.org"]
+  },
+  "devTo": {
+    "minReactions": 25,
+    "maxArticles": 100,
+    "tags": ["ai", "llm", "agents", "mcp", "claude", "claudecode", "rag", "promptengineering", "machinelearning"],
+    "tutorialTags": ["tutorial", "typescript", "javascript", "python"],
+    "aiUse": ["no_ai", "some_ai"]
+  }
+}

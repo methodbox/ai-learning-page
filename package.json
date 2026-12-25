@@ -1,0 +1,9 @@
+{
+  "name": "ai-learning-page",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/collect.ts",
+    "publish-edition": "node scripts/publish.ts"
+  }
+}
