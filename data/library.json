@@ -10,7 +10,8 @@
     "minutes": 26.6,
     "image": "https://i.ytimg.com/vi/438fSpJ-FjE/maxresdefault.jpg",
     "checked": "2026-12-22",
-    "reason": "Shows checks before and after tool calls, with Claude Code hooks. Long: 27 min."
+    "reason": "Shows checks before and after tool calls, with Claude Code hooks. Long: 27 min.",
+    "topic": "development"
   },
   {
     "id": "ba9a590fcb0a",
@@ -23,7 +24,8 @@
     "minutes": 14.9,
     "image": "https://i.ytimg.com/vi/YqxpPI7YUjE/maxresdefault.jpg",
     "checked": "2026-12-22",
-    "reason": "Shows how a small data change breaks other clients, and review rules to stop it. Vendor: Qodo."
+    "reason": "Shows how a small data change breaks other clients, and review rules to stop it. Vendor: Qodo.",
+    "topic": "development"
   },
   {
     "id": "df89e0074788",
@@ -36,7 +38,8 @@
     "minutes": 20.1,
     "image": "https://i.ytimg.com/vi/TlOAhw9t5DA/maxresdefault.jpg",
     "checked": "2026-12-22",
-    "reason": "Six practical problems from long agent tasks, with failures. Vendor: Vorflux."
+    "reason": "Six practical problems from long agent tasks, with failures. Vendor: Vorflux.",
+    "topic": "development"
   },
   {
     "id": "1e20a595663c",
@@ -49,7 +52,8 @@
     "minutes": 18.5,
     "image": "https://i.ytimg.com/vi/9-Y_oS9OBLc/maxresdefault.jpg",
     "checked": "2026-12-22",
-    "reason": "Large benchmark of own GPUs against APIs. imec's figures: break-even at 89% to 15% GPU use."
+    "reason": "Large benchmark of own GPUs against APIs. imec's figures: break-even at 89% to 15% GPU use.",
+    "topic": "other"
   },
   {
     "id": "19b4da3de5bc",
@@ -62,7 +66,8 @@
     "minutes": 18.9,
     "image": "https://i.ytimg.com/vi/AnsXWH2_EBU/maxresdefault.jpg",
     "checked": "2026-12-22",
-    "reason": "How Anthropic checks agent code. Vendor: Anthropic and Sonar. Their own figures."
+    "reason": "How Anthropic checks agent code. Vendor: Anthropic and Sonar. Their own figures.",
+    "topic": "development"
   },
   {
     "id": "8b762a80bda3",
@@ -75,7 +80,8 @@
     "minutes": 9.2,
     "image": "https://i.ytimg.com/vi/Fz2aDazr-B4/maxresdefault.jpg",
     "checked": "2026-12-22",
-    "reason": "A hands-on test of an image-to-SVG model, with limits and tips. Close decision."
+    "reason": "A hands-on test of an image-to-SVG model, with limits and tips. Close decision.",
+    "topic": "other"
   },
   {
     "id": "7ca3e87ea2e6",
@@ -88,7 +94,8 @@
     "minutes": 2,
     "image": "https://lucumr.pocoo.org/social/2026-12-12-debugging-routers-social.png",
     "checked": "2026-12-22",
-    "reason": "Short personal example of an agent that finds router faults. Close decision: useful but thin."
+    "reason": "Short personal example of an agent that finds router faults. Close decision: useful but thin.",
+    "topic": "automation"
   },
   {
     "id": "65922cfb61a3",
@@ -101,7 +108,8 @@
     "minutes": 6,
     "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6af667f57ac0e019ab9e0159_Goal%20Engineering.png",
     "checked": "2026-12-22",
-    "reason": "How to choose the scope of an agent, with one customer case. Vendor: LangChain. Close decision: part opinion."
+    "reason": "How to choose the scope of an agent, with one customer case. Vendor: LangChain. Close decision: part opinion.",
+    "topic": "automation"
   },
   {
     "id": "1e8315f87eba",
@@ -114,7 +122,8 @@
     "minutes": 10,
     "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
     "checked": "2026-12-22",
-    "reason": "JavaScript library with code, limits and speed tests. Vendor: Hugging Face. Close decision: also a launch."
+    "reason": "JavaScript library with code, limits and speed tests. Vendor: Hugging Face. Close decision: also a launch.",
+    "topic": "other"
   },
   {
     "id": "f07a8c1dd489",
@@ -128,7 +137,8 @@
     "image": "https://prose.sh/card.png",
     "checked": "2026-12-22",
     "reason": "Keeps secret keys away from remote agents. Author Antonio Mika, public code. Safe design lesson.",
-    "via": "Hacker News"
+    "via": "Hacker News",
+    "topic": "development"
   },
   {
     "id": "f9eb557b5387",
@@ -142,7 +152,8 @@
     "image": "https://radaibench.org/og-card.png",
     "checked": "2026-12-22",
     "reason": "Shows why a good checklist score can hide bad full results. Named radiologist, public results. Not medical advice.",
-    "via": "Hacker News"
+    "via": "Hacker News",
+    "topic": "other"
   },
   {
     "id": "6fd639fe2f14",
@@ -156,7 +167,8 @@
     "image": "https://i.ytimg.com/vi/NeomX-q4XuE/maxresdefault.jpg",
     "checked": "2026-12-22",
     "reason": "Claude Code gives tasks to a second model. Includes a live test.",
-    "subscribed": true
+    "subscribed": true,
+    "topic": "development"
   },
   {
     "id": "41eb089ecfbe",
@@ -170,7 +182,8 @@
     "image": "https://i.ytimg.com/vi/kydgG7ouy9E/maxresdefault.jpg",
     "checked": "2026-12-22",
     "reason": "How to set up a free always-on agent.",
-    "subscribed": true
+    "subscribed": true,
+    "topic": "automation"
   },
   {
     "id": "a22d8da3edbb",
@@ -184,7 +197,8 @@
     "image": "https://i.ytimg.com/vi/sGH7TXA-BeA/maxresdefault.jpg",
     "checked": "2026-12-22",
     "reason": "When to give work to cheaper models, and what subagents cost.",
-    "subscribed": true
+    "subscribed": true,
+    "topic": "development"
   },
   {
     "id": "be7e80d16dd9",
@@ -198,7 +212,8 @@
     "image": "https://i.ytimg.com/vi/PL0rKzb-0K0/maxresdefault.jpg",
     "checked": "2026-12-22",
     "reason": "Seven steps to connect Claude agents to Slack.",
-    "subscribed": true
+    "subscribed": true,
+    "topic": "automation"
   },
   {
     "id": "1e48799876fb",
@@ -212,7 +227,8 @@
     "image": "https://i.ytimg.com/vi/q35Yy_JY5Bw/maxresdefault.jpg",
     "checked": "2026-12-22",
     "reason": "Seven repositories that use Jev in Claude Code. Close decision.",
-    "subscribed": true
+    "subscribed": true,
+    "topic": "development"
   },
   {
     "id": "3155b5aca52c",
@@ -226,7 +242,8 @@
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
     "checked": "2026-12-22",
     "reason": "What to record when AI makes a decision about a person. Small Python function.",
-    "aiUse": "some_ai"
+    "aiUse": "some_ai",
+    "topic": "other"
   },
   {
     "id": "a1256c26adc9",
@@ -240,7 +257,8 @@
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png",
     "checked": "2026-12-22",
     "reason": "Guardrails for an agent's tools, in JavaScript, with a test that needs no model.",
-    "aiUse": "some_ai"
+    "aiUse": "some_ai",
+    "topic": "automation"
   },
   {
     "id": "2b1e6baae663",
@@ -255,7 +273,8 @@
     "checked": "2026-12-22",
     "reason": "Two Claude chats play chess through an MCP server in Python. Can be a tutorial.",
     "aiUse": "some_ai",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "other"
   },
   {
     "id": "9ece3ebc280f",
@@ -269,7 +288,8 @@
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg",
     "checked": "2026-12-22",
     "reason": "Measures how long agent tasks take. The paper that it uses agrees.",
-    "aiUse": "some_ai"
+    "aiUse": "some_ai",
+    "topic": "development"
   },
   {
     "id": "062a36470142",
@@ -284,7 +304,8 @@
     "checked": "2026-12-22",
     "reason": "A gate that checks an agent's pull request with tests, not with another model. Public code.",
     "aiUse": "some_ai",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "development"
   },
   {
     "id": "bad367a76340",
@@ -298,7 +319,8 @@
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F701t0c2zifz0n0n7667t.jpg",
     "checked": "2026-12-22",
     "reason": "Change written rules for an agent into scripts and hooks. Close decision: few details.",
-    "aiUse": "some_ai"
+    "aiUse": "some_ai",
+    "topic": "development"
   },
   {
     "id": "ca9da60c607e",
@@ -312,7 +334,8 @@
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmgs6l9c0sd1b4wf64t06.png",
     "checked": "2026-12-22",
     "reason": "A weekly digest tool in Node.js, with what broke. Very near to this project.",
-    "aiUse": "some_ai"
+    "aiUse": "some_ai",
+    "topic": "automation"
   },
   {
     "id": "26898e3d43a9",
@@ -326,7 +349,8 @@
     "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk8etnti3yzklam8s1ep3.png",
     "checked": "2026-12-22",
     "reason": "A small test of errors in model reasoning. Close decision: 15 questions only.",
-    "aiUse": "some_ai"
+    "aiUse": "some_ai",
+    "topic": "other"
   },
   {
     "id": "f149ee8375b0",
@@ -340,7 +364,8 @@
     "image": "https://i.ytimg.com/vi/wtaRjOFqdyU/maxresdefault.jpg",
     "checked": "2026-12-22",
     "reason": "Prompts that make a guide to your writing style.",
-    "subscribed": true
+    "subscribed": true,
+    "topic": "other"
   },
   {
     "id": "7ae36e902778",
@@ -355,7 +380,8 @@
     "checked": "2026-12-22",
     "reason": "Skills from 300 job posts, with a sample project. Sponsored.",
     "sponsored": true,
-    "subscribed": true
+    "subscribed": true,
+    "topic": "other"
   },
   {
     "id": "051360c800b1",
@@ -370,7 +396,8 @@
     "checked": "2026-12-22",
     "reason": "Skills in order: context, RAG, agents, evals. Close decision. Sponsored.",
     "sponsored": true,
-    "subscribed": true
+    "subscribed": true,
+    "topic": "other"
   },
   {
     "id": "5ba5601589c8",
@@ -385,7 +412,8 @@
     "checked": "2026-12-22",
     "reason": "Builds the program around an agent: tool checks, limits and tests. Public code. Best match for the reader.",
     "tutorial": true,
-    "parts": 4
+    "parts": 4,
+    "topic": "automation"
   },
   {
     "id": "97bfab37764a",
@@ -399,7 +427,8 @@
     "image": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/1d251ce9-4e88-476b-9a54-0face0578c19.png",
     "checked": "2026-12-22",
     "reason": "A translator in Next.js with the AI in Chrome. No API cost. Agrees with the Chrome documentation.",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "development"
   },
   {
     "id": "f59c69db41b9",
@@ -413,7 +442,8 @@
     "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cbbc37b8-4405-4aa3-a691-0d7c7301baf2.png",
     "checked": "2026-12-22",
     "reason": "Gives a coding agent a browser to test its own work. The last part is about the author's free tool.",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "development"
   },
   {
     "id": "8e6877c2d081",
@@ -427,7 +457,8 @@
     "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c4c96758-54f5-4b88-9f00-639ecff705f9.png",
     "checked": "2026-12-22",
     "reason": "A support assistant with the Claude API: history, tools and tests. Agrees with the Claude documentation.",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "automation"
   },
   {
     "id": "4f0f069756e5",
@@ -441,7 +472,8 @@
     "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/87096379-4cf7-4701-a76c-c09964d519e1.png",
     "checked": "2026-12-22",
     "reason": "Safe access to an API through MCP. It uses version 1 of the MCP package and says so. Version 2 has different names.",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "automation"
   },
   {
     "id": "15cc97766d70",
@@ -455,7 +487,8 @@
     "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png",
     "checked": "2026-12-22",
     "reason": "Three ways to control the context of a long agent task. Uses Google ADK. Agrees with its documentation.",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "automation"
   },
   {
     "id": "d0cc0bfa07c5",
@@ -469,7 +502,8 @@
     "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png",
     "checked": "2026-12-22",
     "reason": "An agent that reads encrypted documents only with permission. A teaching version, and it says so.",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "other"
   },
   {
     "id": "1875fdf8e33e",
@@ -483,7 +517,8 @@
     "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/fc6aa940-cdca-4307-8416-682b5d660091.png",
     "checked": "2026-12-22",
     "reason": "How to check a value from a model with fixed code. Uses the author's free package. Narrow example, general lesson.",
-    "tutorial": true
+    "tutorial": true,
+    "topic": "automation"
   },
   {
     "id": "362c9eec9baf",
@@ -496,7 +531,8 @@
     "minutes": 27.9,
     "image": "https://i.ytimg.com/vi/SJywU4UQryQ/maxresdefault.jpg",
     "checked": null,
-    "reason": "Accepted source. The checks were not applied."
+    "reason": "Accepted source. The checks were not applied.",
+    "topic": "automation"
   },
   {
     "id": "7a8ba40b67c1",
@@ -509,7 +545,8 @@
     "minutes": 27.5,
     "image": "https://i.ytimg.com/vi/Hgd1rxrIYGM/maxresdefault.jpg",
     "checked": null,
-    "reason": "Accepted source. The checks were not applied."
+    "reason": "Accepted source. The checks were not applied.",
+    "topic": "other"
   },
   {
     "id": "10349e2314e0",
@@ -522,6 +559,7 @@
     "minutes": 21.6,
     "image": "https://i.ytimg.com/vi/aPSbZbOzB4s/maxresdefault.jpg",
     "checked": null,
-    "reason": "Accepted source. The checks were not applied."
+    "reason": "Accepted source. The checks were not applied.",
+    "topic": "other"
   }
 ]

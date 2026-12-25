@@ -113,7 +113,9 @@
 
   function task(t) {
     const button = el("button", { type: "button", class: "btn dark", onclick: () => copy(t.code, button) }, "Copy the code");
-    const open = link(playground(t.code), "Open in the TypeScript Playground");
+    const open = t.language === "Python"
+      ? link("https://www.programiz.com/python-programming/online-compiler/", "Open an online Python editor")
+      : link(playground(t.code), "Open in the TypeScript Playground");
     open.className = "btn dark";
     return band("task", el("h2", {}, "Practice"),
       el("div", { class: "task" },

@@ -47,14 +47,14 @@
   ],
   "hackerNews": {
     "minPoints": 50,
-    "searches": ["LLM", "AI agents", "coding agent", "Claude", "prompt", "evals", "RAG", "MCP server", "embeddings"],
+    "searches": ["LLM", "AI agents", "coding agent", "Claude", "prompt", "evals", "RAG", "MCP server", "embeddings", "Python LLM", "AI automation", "AI code review"],
     "blockedHosts": ["github.com", "youtube.com", "youtu.be", "x.com", "twitter.com", "arxiv.org", "reddit.com", "linkedin.com", "nytimes.com", "wsj.com", "washingtonpost.com", "bloomberg.com", "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "cnn.com", "cnbc.com", "theguardian.com", "ft.com", "forbes.com", "businessinsider.com", "theverge.com", "techcrunch.com", "wired.com", "axios.com", "theatlantic.com", "economist.com", "404media.co", "theinformation.com", "fortune.com", "npr.org", "politico.com", "time.com", "latimes.com", "foxnews.com", "nbcnews.com", "engadget.com", "gizmodo.com", "zdnet.com", "venturebeat.com", "cbsnews.com", "cbc.ca", "futurism.com", "247wallst.com", "tomshardware.com", "stanforddaily.com", "krebsonsecurity.com", "europeanbusinessmagazine.com", "xda-developers.com", "thedrive.com", "en.ara.cat", "defence24.com", "kenklippenstein.com", "thecivilian.co.nz", "the-decoder.com", "tangled.org"]
   },
   "devTo": {
     "minReactions": 25,
     "maxArticles": 100,
     "tags": ["ai", "llm", "agents", "mcp", "claude", "claudecode", "rag", "promptengineering", "machinelearning"],
-    "tutorialTags": ["tutorial", "typescript", "javascript", "python"],
+    "tutorialTags": ["tutorial", "typescript", "javascript", "python", "automation", "devops", "testing"],
     "aiUse": ["no_ai", "some_ai"]
   }
 }

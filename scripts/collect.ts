@@ -22,7 +22,7 @@ interface Config {
 }
 interface Item {
   id: string; kind: "video" | "article"; source: string; title: string; url: string; author: string; date: string;
-  minutes: number; image: string | null; vendor: boolean; aboutAi: boolean; via?: "Hacker News"; points?: number; aiUse?: string; sponsored?: boolean; subscribed?: boolean; trusted?: boolean; tutorial?: boolean; textFile?: string; description?: string;
+  minutes: number; image: string | null; vendor: boolean; aboutAi: boolean; via?: "Hacker News"; points?: number; aiUse?: string; sponsored?: boolean; subscribed?: boolean; trusted?: boolean; tutorial?: boolean; topics?: string[]; textFile?: string; description?: string;
 }
 interface Report { source: string; kind: "video" | "article"; recent: number; fits: number; fitsAndAi: number; short: number; atLeast: boolean; removed: Record<string, number>; problem: string }
 
@@ -49,6 +49,14 @@ const idOf = (url: string) => createHash("sha256").update(url).digest("hex").sli
 // A quick topic filter, not a quality check. It must match two times, or one time in the title.
 const AI = /\b(AI|LLMs?|GPT|Claude|Gemini|language models?|agents?|agentic|prompts?|prompting|RAG|evals?|embeddings?|transformers?|fine-?tun\w*|inference|MCP|tokens?|machine learning|neural|copilot|codex)\b/gi;
 const aboutAi = (title: string, text: string) => (title.match(AI)?.length ?? 0) > 0 || (text.match(AI)?.length ?? 0) > 1;
+
+// Hints for the main topics of the page. Claude reads the item and decides.
+const TOPICS: [string, RegExp][] = [
+  ["software development", /\b(coding agents?|code review|pull requests?|refactor\w*|debug\w*|unit tests?|test suites?|codebase|developers?|software engineer\w*|claude code|copilot|codex|cursor|CI\/CD|GitHub Actions|IDE)\b/gi],
+  ["task automation", /\b(automat\w+|workflows?|scheduled?|cron|pipelines?|integrations?|webhooks?|triage|extract\w*|scrap(e|er|ing)|back[- ]?office|MCP|tool calls?|tool use)\b/gi],
+  ["Python", /\b(python|pip install|pydantic|fastapi|pandas|jupyter|langchain|langgraph)\b/gi],
+];
+const topicsOf = (title: string, text: string) => TOPICS.filter(([, words]) => (title.match(words)?.length ?? 0) > 0 || (text.match(words)?.length ?? 0) > 2).map(([name]) => name);
 
 const newReport = (source: string, kind: Report["kind"]): Report => ({ source, kind, recent: 0, fits: 0, fitsAndAi: 0, short: 0, atLeast: false, removed: {}, problem: "" });
 const removedItems: { source: string; why: string; title: string; url: string; minutes?: number }[] = [];
@@ -128,7 +136,7 @@ async function collectChannel(channel: Channel, key: string, items: Item[]): Pro
       keep(report, {
         id: idOf(url), kind: "video", source: channel.name, title: v.snippet.title, url, author: channel.name, date: v.snippet.publishedAt,
         minutes, image: (t.maxres ?? t.high ?? t.medium ?? t.default)?.url ?? null, vendor: channel.vendor ?? false,
-        aboutAi: aboutAi(v.snippet.title, v.snippet.description), description: v.snippet.description.slice(0, 3000),
+        aboutAi: aboutAi(v.snippet.title, v.snippet.description), topics: topicsOf(v.snippet.title, v.snippet.description), description: v.snippet.description.slice(0, 3000),
         // The site owner knows this channel well, so an exaggerated title alone does not remove the video.
         subscribed: channel.subscribed ?? false,
         // This channel is accepted for now without the quality checks. The card must say so.
@@ -290,7 +298,7 @@ async function collectDevTo(items: Item[]): Promise<Report> {
       writeFileSync(join(root, textFile), `${text}\n`);
       keep(report, {
         id, kind: "article", source: "DEV Community", title: a.title, url: a.url, author: a.user.name, date: a.published_at, minutes,
-        image: a.cover_image ?? a.social_image ?? null, vendor: Boolean(a.organization), aboutAi: aboutAi(a.title, text), points: a.positive_reactions_count, aiUse: level,
+        image: a.cover_image ?? a.social_image ?? null, vendor: Boolean(a.organization), aboutAi: aboutAi(a.title, text), topics: topicsOf(a.title, text), points: a.positive_reactions_count, aiUse: level,
         tutorial, textFile,
       }, items);
     } catch (err) {
@@ -330,7 +338,8 @@ const table = (kind: Report["kind"]) => [
   `|---|---|---|---|${kind === "video" ? "---|" : ""}---|`,
   ...reports.filter((r) => r.kind === kind).map((r) => `| ${r.source} | ${r.recent}${r.atLeast ? "+" : ""} | ${r.fits} | ${r.fitsAndAi} |${kind === "video" ? ` ${r.short} |` : ""} ${cell([r.problem, ...Object.entries(r.removed).map(([k, n]) => `${n} ${k}`)].filter(Boolean).join(", "))} |`),
 ].join("\n");
-const summary = `Videos about AI that fit: ${total("video")}. Articles about AI that fit: ${total("article")}. Possible tutorials about AI: ${items.filter((i) => i.aboutAi && i.tutorial).length}. Sources with a problem: ${reports.filter((r) => r.problem).length} of ${reports.length}.`;
+const withTopic = (name: string) => items.filter((i) => i.aboutAi && i.topics?.includes(name)).length;
+const summary = `Videos about AI that fit: ${total("video")}. Articles about AI that fit: ${total("article")}. About software development: ${withTopic("software development")}. About task automation: ${withTopic("task automation")}. With Python: ${withTopic("Python")}. Possible tutorials about AI: ${items.filter((i) => i.aboutAi && i.tutorial).length}. Sources with a problem: ${reports.filter((r) => r.problem).length} of ${reports.length}.`;
 writeFileSync(join(root, "logs", "source-report.md"), `# Source report\n\n${startedAt.toString()}\n\n${summary}\n\nThe eight quality checks are not applied yet. A "+" means that there can be more items than the script can see.\n\n## Videos\n\n${table("video")}\n\n## Articles\n\n${table("article")}\n`);
 appendFileSync(join(root, "logs", "runs.log"), `${startedAt.toISOString()}\tcollect\t${summary}\n`);
 console.log(`\n${summary}\nFull report: logs/source-report.md`);

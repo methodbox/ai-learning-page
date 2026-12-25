@@ -63,19 +63,23 @@ draft.quiz.forEach((q, n) => need(q.options.length >= 3 && Number.isInteger(q.an
 
 /** The part of a practice file between the START and END lines. */
 function middle(file: string): string {
-  if (!/^practice\/[\w./-]+\.ts$/.test(file) || file.includes("..") || !existsSync(path(file))) { errors.push(`practice file is missing: ${file}`); return ""; }
-  const m = /\/\/ -+ START[^\n]*\n([\s\S]*?)\/\/ -+ END/.exec(readFileSync(path(file), "utf8"));
+  if (!/^practice\/[\w./-]+\.(ts|py)$/.test(file) || file.includes("..") || !existsSync(path(file))) { errors.push(`practice file is missing: ${file}`); return ""; }
+  const m = /(?:\/\/|#) -+ START[^\n]*\n([\s\S]*?)(?:\/\/|#) -+ END/.exec(readFileSync(path(file), "utf8"));
   need(m, `${file} has no START and END lines`);
   return m?.[1].trim() ?? "";
 }
 middle(draft.task.file);
 draft.task.code = existsSync(path(draft.task.file)) ? readFileSync(path(draft.task.file), "utf8") : "";
-need(!/^\s*import\b|\brequire\(|\bprocess\./m.test(draft.task.code), "the practice file must run in a browser: do not use import, require or process");
+const python = draft.task.language === "Python";
+need(python || draft.task.language === "TypeScript", "the practice language must be TypeScript or Python");
+need([draft.task.file, draft.task.solutionFile].every((f) => f.endsWith(python ? ".py" : ".ts")), "the practice files do not agree with the language");
+// The reader runs the task on a website, so it must work without files, packages or a network.
+need(python ? !/\binput\(|\bopen\(|^\s*(import|from)\s+(os|subprocess|socket|urllib|http|requests|anthropic|openai)\b/m.test(draft.task.code) : !/^\s*import\b|\brequire\(|\bprocess\./m.test(draft.task.code), "the practice file must run on a website: no packages, files, network or user input");
 need(draft.task.code.length <= 8000, "the practice file has more than 8000 characters, which is too long for the Playground link");
 draft.task.solutionCode = middle(draft.task.solutionFile);
 if (!errors.length) {
   // The solution must run and pass its own checks. The start file must not pass yet.
-  const run = (file: string) => { try { return execFileSync(process.execPath, [path(file)], { cwd: root, encoding: "utf8", timeout: 30_000, stdio: ["ignore", "pipe", "pipe"] }); } catch (err) { return `ERROR ${(err as Error).message}`; } };
+  const run = (file: string) => { try { return execFileSync(python ? "python3" : process.execPath, python ? ["-I", "-S", path(file)] : [path(file)], { cwd: root, encoding: "utf8", timeout: 30_000, stdio: ["ignore", "pipe", "pipe"] }); } catch (err) { return `ERROR ${(err as Error).message}`; } };
   const good = run(draft.task.solutionFile);
   need(/PASS/.test(good) && !/FAIL|ERROR/.test(good), "the solution does not pass its checks");
   need(/FAIL/.test(run(draft.task.file)), "the practice file has no FAIL, so there is nothing to do");
