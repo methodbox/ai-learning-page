@@ -216,21 +216,6 @@
     "topic": "automation"
   },
   {
-    "id": "1e48799876fb",
-    "kind": "video",
-    "source": "AI Edge",
-    "title": "7 Jev Repos That 10x Claude Code (Free)",
-    "url": "https://www.youtube.com/watch?v=q35Yy_JY5Bw",
-    "author": "AI Edge",
-    "date": "2026-09-25T17:44:34Z",
-    "minutes": 15.6,
-    "image": "https://i.ytimg.com/vi/q35Yy_JY5Bw/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "Seven repositories that use Jev in Claude Code. Close decision.",
-    "subscribed": true,
-    "topic": "development"
-  },
-  {
     "id": "3155b5aca52c",
     "kind": "article",
     "source": "DEV Community",
@@ -292,22 +277,6 @@
     "topic": "development"
   },
   {
-    "id": "062a36470142",
-    "kind": "article",
-    "source": "DEV Community",
-    "title": "AI agents open 17 million pull requests a month. I built a gate that rejects the ones that lie.",
-    "url": "https://dev.to/aws-builders/ai-agents-open-17-million-pull-requests-a-month-i-built-a-gate-that-rejects-the-ones-that-lie-46n7",
-    "author": "Sarvar Nadaf",
-    "date": "2026-11-17T15:45:44Z",
-    "minutes": 6,
-    "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F47s0e2be4j51zon2k68m.png",
-    "checked": "2026-12-22",
-    "reason": "A gate that checks an agent's pull request with tests, not with another model. Public code.",
-    "aiUse": "some_ai",
-    "tutorial": true,
-    "topic": "development"
-  },
-  {
     "id": "bad367a76340",
     "kind": "article",
     "source": "DEV Community",
@@ -350,21 +319,6 @@
     "checked": "2026-12-22",
     "reason": "A small test of errors in model reasoning. Close decision: 15 questions only.",
     "aiUse": "some_ai",
-    "topic": "other"
-  },
-  {
-    "id": "f149ee8375b0",
-    "kind": "video",
-    "source": "Dan Martell",
-    "title": "How to Make AI Sound EXACTLY Like you",
-    "url": "https://www.youtube.com/watch?v=wtaRjOFqdyU",
-    "author": "Dan Martell",
-    "date": "2026-09-30T13:00:39Z",
-    "minutes": 18.2,
-    "image": "https://i.ytimg.com/vi/wtaRjOFqdyU/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "Prompts that make a guide to your writing style.",
-    "subscribed": true,
     "topic": "other"
   },
   {
@@ -549,17 +503,19 @@
     "topic": "other"
   },
   {
-    "id": "10349e2314e0",
+    "id": "0247398ac06d",
     "kind": "video",
-    "source": "Dan Martell",
-    "title": "These Are the Best AI Tools in 2026",
-    "url": "https://www.youtube.com/watch?v=aPSbZbOzB4s",
-    "author": "Dan Martell",
-    "date": "2026-09-23T13:00:30Z",
-    "minutes": 21.6,
-    "image": "https://i.ytimg.com/vi/aPSbZbOzB4s/maxresdefault.jpg",
-    "checked": null,
-    "reason": "Accepted source. The checks were not applied.",
-    "topic": "other"
+    "source": "Matt Pocock",
+    "title": "The Home Repo: The effortless multi-repo agent setup",
+    "url": "https://www.youtube.com/watch?v=hWe-j78vNpc",
+    "author": "Matt Pocock",
+    "date": "2026-11-12T11:55:26Z",
+    "minutes": 8.9,
+    "image": "https://i.ytimg.com/vi/hWe-j78vNpc/maxresdefault.jpg",
+    "trusted": false,
+    "subscribed": false,
+    "checked": "2026-12-26",
+    "reason": "One repository with shared skills and pointers to the others. The speaker also published the pattern as an article.",
+    "topic": "development"
   }
 ]

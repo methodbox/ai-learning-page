@@ -1,1 +1,1 @@
-window.EDITIONS = ["2026-12-22"];
+window.EDITIONS = ["2026-12-22","2026-12-26"];

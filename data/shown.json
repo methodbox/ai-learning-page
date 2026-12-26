@@ -29,5 +29,36 @@
     "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-harness-from-scratch-in-typescript/",
     "date": "2026-12-22",
     "part": 1
+  },
+  {
+    "id": "6536e6f0519f",
+    "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "6e0b2c9c686f",
+    "url": "https://www.youtube.com/watch?v=2JahoOOwHrQ",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "f149ee8375b0",
+    "url": "https://www.youtube.com/watch?v=wtaRjOFqdyU",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "3398b1f1a47f",
+    "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "062a36470142",
+    "url": "https://dev.to/aws-builders/ai-agents-open-17-million-pull-requests-a-month-i-built-a-gate-that-rejects-the-ones-that-lie-46n7",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "5ba5601589c8",
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-harness-from-scratch-in-typescript/",
+    "date": "2026-12-26",
+    "part": 2
   }
 ]
