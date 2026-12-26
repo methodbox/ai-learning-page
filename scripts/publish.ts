@@ -26,7 +26,7 @@ const path = (...parts: string[]) => join(root, ...parts);
 const read = <T>(file: string, other: T): T => (existsSync(path(file)) ? (JSON.parse(readFileSync(path(file), "utf8")) as T) : other);
 const save = (file: string, value: unknown) => writeFileSync(path(file), JSON.stringify(value, null, 2) + "\n");
 
-const { limits } = read<{ limits: Record<"maxAgeDays" | "maxVideoMinutes" | "maxArticleMinutes" | "maxTutorialMinutes", number> }>("config/sources.json", { limits: { maxAgeDays: 90, maxVideoMinutes: 30, maxArticleMinutes: 10, maxTutorialMinutes: 60 } });
+const { limits, channels } = read<{ limits: Record<"maxAgeDays" | "maxVideoMinutes" | "maxArticleMinutes" | "maxTutorialMinutes", number>; channels?: { name: string; trusted?: boolean }[] }>("config/sources.json", { limits: { maxAgeDays: 90, maxVideoMinutes: 30, maxArticleMinutes: 10, maxTutorialMinutes: 60 } });
 const draft = read<Draft | null>("data/draft.json", null);
 const errors: string[] = [];
 const need = (ok: unknown, text: string) => { if (!ok) errors.push(text); };
@@ -85,6 +85,12 @@ for (const i of items) {
   need(from || old.includes(i.id), `"${i.title}": not in the library, and no "keep" in the review`);
   if (from) need(from.url === i.url && from.date.slice(0, 10) === i.date.slice(0, 10) && from.updated?.slice(0, 10) === i.updated?.slice(0, 10), `"${i.title}": the link or the date is not the same as in the source data`);
   if (from?.parts) need(i.part && i.part <= from.parts, `"${i.title}": give the part, from 1 to ${from.parts}`);
+}
+// The reader must see which videos did not get the quality checks.
+const UNCHECKED = "Accepted, not checked";
+for (const v of draft.videos) if (channels?.some((c) => c.trusted && c.name === v.source)) {
+  need(v.labels.includes(UNCHECKED), `"${v.title}": add the label "${UNCHECKED}"`);
+  need(draft.footer.includes(UNCHECKED), `the footer must say that items with the label "${UNCHECKED}" did not get the quality checks`);
 }
 const total = draft.start.reduce((n, s) => n + s.minutes, 0);
 need(total <= 45, `"Start here" is ${total} minutes. 45 is the maximum`);

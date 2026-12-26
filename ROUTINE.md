@@ -43,7 +43,7 @@ These checks replace the checks in any skill. An item must pass all eight checks
 Special rules:
 
 - **subscribed:** an exaggerated title alone does not fail. Write a plain `title`, and put the original in `originalTitle`. Fear and attack headlines still fail.
-- **trusted:** do not apply the eight checks. AI must be the main subject, and it must not be a paid advertisement. Add the label "Accepted, not checked".
+- **trusted:** do not apply the eight checks. AI must be the main subject, and it must not be a paid advertisement. Add the label "Accepted, not checked", and end the sentence about the checks in `footer` with: except those with the label "Accepted, not checked".
 - **Sponsors:** a sponsored video can pass, with the label "Sponsored". A video that a company paid for and that is mainly about its product fails.
 - **Vendor:** if the author works for a company that sells the subject, add a label, such as "Vendor: about an AWS product".
 - **DEV Community:** show the author's statement about AI: "Written by hand, says the author" for `no_ai`, "AI-assisted, says the author" for `some_ai`.

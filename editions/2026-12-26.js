@@ -62,7 +62,9 @@ window.addEdition({
    "author": "Dan Martell",
    "source": "Dan Martell",
    "date": "2026-09-30",
-   "labels": [],
+   "labels": [
+    "Accepted, not checked"
+   ],
    "summary": "Three prompts that make AI interview you, study your emails and documents, and write a guide to your style."
   }
  ],
@@ -218,5 +220,5 @@ window.addEdition({
    "It returns the few fields that the agent needs."
   ]
  },
- "footer": "Claude selected these items, wrote the summaries and made the practice task, the quiz and the ideas. The items come from approved sources and passed the quality checks. Labels show when an author has a connection to the subject."
+ "footer": "Claude selected these items, wrote the summaries and made the practice task, the quiz and the ideas. The items come from approved sources and passed the quality checks, except those with the label \"Accepted, not checked\". Labels show when an author has a connection to the subject."
 });

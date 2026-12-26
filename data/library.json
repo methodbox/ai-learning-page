@@ -486,7 +486,9 @@
     "image": "https://i.ytimg.com/vi/SJywU4UQryQ/maxresdefault.jpg",
     "checked": null,
     "reason": "Accepted source. The checks were not applied.",
-    "topic": "automation"
+    "topic": "automation",
+    "subscribed": true,
+    "trusted": true
   },
   {
     "id": "7a8ba40b67c1",
@@ -500,7 +502,9 @@
     "image": "https://i.ytimg.com/vi/Hgd1rxrIYGM/maxresdefault.jpg",
     "checked": null,
     "reason": "Accepted source. The checks were not applied.",
-    "topic": "other"
+    "topic": "other",
+    "subscribed": true,
+    "trusted": true
   },
   {
     "id": "0247398ac06d",
