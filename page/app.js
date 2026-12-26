@@ -76,7 +76,7 @@
       thumb,
       el("h3", {}, item.title),
       item.originalTitle && el("p", { class: "was" }, `Original title: ${item.originalTitle}`),
-      el("p", { class: "dim" }, `${item.author}, ${shortDay(item.date)}`),
+      el("p", { class: "dim" }, `${item.author}, ${item.updated ? `updated ${shortDay(item.updated)}` : shortDay(item.date)}`),
       item.labels?.length ? el("p", { class: "dim labels" }, item.labels.join(" · ")) : null,
       el("p", {}, item.summary),
     );
@@ -109,13 +109,13 @@
   const codeBox = (text) => el("pre", { tabindex: "0" }, el("code", {}, text));
 
   // The TypeScript Playground reads the code from the part of the address after "#src=".
-  const playground = (code) => `https://www.typescriptlang.org/play/#src=${encodeURIComponent(code)}`;
+  const playground = (t) => `https://www.typescriptlang.org/play/${t.language === "JavaScript" ? "?noImplicitAny=false&filetype=js" : ""}#src=${encodeURIComponent(t.code)}`;
 
   function task(t) {
     const button = el("button", { type: "button", class: "btn dark", onclick: () => copy(t.code, button) }, "Copy the code");
     const open = t.language === "Python"
       ? link("https://www.programiz.com/python-programming/online-compiler/", "Open an online Python editor")
-      : link(playground(t.code), "Open in the TypeScript Playground");
+      : link(playground(t), "Open in the TypeScript Playground");
     open.className = "btn dark";
     return band("task", el("h2", {}, "Practice"),
       el("div", { class: "task" },

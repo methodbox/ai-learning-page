@@ -4,3 +4,4 @@ logs/
 data/tmp/
 data/new-items.json
 data/draft.json
+data/candidates.md

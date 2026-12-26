@@ -12,9 +12,9 @@ export function decode(text: string): string {
 
 const clean = (s: string) => decode(s.replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
 
-export interface FeedItem { title: string; url: string; date: string | null; author: string; html: string }
+export interface FeedItem { title: string; url: string; date: string | null; updated: string | null; author: string; html: string }
 
-/** Reads RSS and Atom. "date" is the first publication date, or null. */
+/** Reads RSS and Atom. "date" is the first publication date, or null. "updated" is the last change. */
 export function parseFeed(xml: string, base: string): FeedItem[] {
   const blocks = xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) ?? [];
   return blocks.flatMap((block) => {
@@ -30,7 +30,7 @@ export function parseFeed(xml: string, base: string): FeedItem[] {
     let url: string;
     try { url = new URL(href, base).href; } catch { return []; }
     const author = /<author>[\s\S]*?<name>([\s\S]*?)<\/name>/.exec(block)?.[1] ?? tag("dc:creator") ?? "";
-    return [{ title: clean(tag("title")), url, date: toIso(tag("published") || tag("pubDate") || tag("dc:date")), author: clean(author || tag("author")), html: tag("content:encoded") || tag("content") }];
+    return [{ title: clean(tag("title")), url, date: toIso(tag("published") || tag("pubDate") || tag("dc:date")), updated: toIso(tag("updated")), author: clean(author || tag("author")), html: tag("content:encoded") || tag("content") }];
   });
 }
 
@@ -53,12 +53,22 @@ export function earliest(a: string | null, b: string | null): string | null {
   return a && b ? (Date.parse(a) <= Date.parse(b) ? a : b) : (a ?? b);
 }
 
+export function latest(...dates: (string | null)[]): string | null {
+  return dates.reduce((a, b) => (a && b ? (Date.parse(a) >= Date.parse(b) ? a : b) : (a ?? b)), null);
+}
+
 const MONTHS = "jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec";
 
-/** Finds a date that stands on its own short line near the top, such as "December 17, 2026". */
-export function shownDate(text: string): string | null {
-  for (const line of text.split("\n").slice(0, 60)) {
-    if (line.length > 45) continue;
+/**
+ * Finds a date that stands on its own short line near the top, such as "December 17, 2026".
+ * With "updated", it finds only a date with a word such as "Updated". Without it, it ignores those dates.
+ */
+export function shownDate(text: string, updated = false): string | null {
+  const lines = text.split("\n").slice(0, 60);
+  for (const [n, line] of lines.entries()) {
+    if (line.length > (updated ? 80 : 45)) continue;
+    const isUpdate = /\b(updated|modified|revised)\b/i.test(line) || /\b(updated|modified|revised)( on)?:?$/i.test(lines[n - 1] ?? "");
+    if (isUpdate !== updated) continue;
     const a = new RegExp(`\\b(${MONTHS})[a-z]*\\.? (\\d{1,2})(?:st|nd|rd|th)?,? (20\\d\\d)\\b`, "i").exec(line);
     const b = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)? (${MONTHS})[a-z]*\\.?,? (20\\d\\d)\\b`, "i").exec(line);
     const c = /\b(20\d\d)[-./](\d{1,2})[-./](\d{1,2})\b/.exec(line);
@@ -99,7 +109,7 @@ export function htmlToText(html: string): string {
 
 export const countWords = (text: string) => text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 
-export interface Article { title: string; author: string; date: string | null; image: string | null; text: string; words: number; statedMinutes: number }
+export interface Article { title: string; author: string; date: string | null; updated: string | null; image: string | null; text: string; words: number; statedMinutes: number }
 
 export function parseArticle(html: string, url: string): Article {
   const metas = new Map<string, string>();
@@ -112,6 +122,7 @@ export function parseArticle(html: string, url: string): Article {
   const ld = [...html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map((m) => m[1]).join("\n");
   const ldAuthor = /"author"\s*:\s*\[?\s*\{[^{}]*?"name"\s*:\s*"([^"]+)"/.exec(ld)?.[1];
   const ldDate = /"datePublished"\s*:\s*"([^"]+)"/.exec(ld)?.[1];
+  const ldUpdated = /"dateModified"\s*:\s*"([^"]+)"/.exec(ld)?.[1];
   const timeTag = /<time[^>]*datetime=["']([^"']+)["']/i.exec(html)?.[1];
 
   // Use <article> or <main> only if it holds at least half of the words on the page.
@@ -126,6 +137,7 @@ export function parseArticle(html: string, url: string): Article {
     title: metas.get("og:title") ?? clean(/<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1] ?? ""),
     author: /^https?:/.test(author) ? "" : author,
     date: earliest(toIso(metas.get("article:published_time") ?? ldDate ?? metas.get("datepublished") ?? metas.get("date") ?? timeTag), shownDate(text)),
+    updated: latest(toIso(metas.get("article:modified_time")), toIso(metas.get("og:updated_time")), toIso(ldUpdated), shownDate(text, true)),
     image, text, words: countWords(text),
     statedMinutes: Number(/\b(\d{1,3})[\s-]*min(?:ute)?s?\.?\s+read/i.exec(full.slice(0, 3000))?.[1] ?? /(?:^|\n)(\d{1,3})\s*mins?(?:\n|$)/.exec(full.slice(0, 3000))?.[1] ?? 0),
   };
