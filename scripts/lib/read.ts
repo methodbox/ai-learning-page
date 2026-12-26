@@ -34,6 +34,15 @@ export function parseFeed(xml: string, base: string): FeedItem[] {
   });
 }
 
+/** Reads a sitemap. "children" holds the links to other sitemaps. */
+export function parseSitemap(xml: string): { pages: { url: string; changed: string | null }[]; children: { url: string; changed: string | null }[] } {
+  const read = (tag: string) => [...xml.matchAll(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`, "g"))].flatMap(([, block]) => {
+    const url = decode(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)/.exec(block)?.[1] ?? "");
+    return url ? [{ url, changed: toIso(/<lastmod>\s*(?:<!\[CDATA\[)?\s*([^<\]]+)/.exec(block)?.[1]) }] : [];
+  });
+  return { pages: read("url"), children: read("sitemap") };
+}
+
 /** Finds the feed that a page names in its head. */
 export function findFeedLink(html: string, base: string): string | null {
   for (const [link] of html.matchAll(/<link\s[^>]*>/gi)) {

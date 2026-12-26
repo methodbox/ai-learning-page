@@ -1,6 +1,7 @@
 {
   "limits": {
     "maxAgeDays": 90,
+    "tutorialsFrom": "2025-06-01",
     "minVideoMinutes": 5,
     "maxVideoMinutes": 30,
     "preferredVideoMinutes": 15,
@@ -49,6 +50,16 @@
     { "name": "Cloudflare", "site": "https://blog.cloudflare.com/tag/workers-ai/", "feeds": ["https://blog.cloudflare.com/tag/workers-ai/rss/"], "vendor": true },
     { "name": "Modal", "site": "https://modal.com/blog", "feeds": ["https://modal.com/blog/atom.xml"], "vendor": true }
   ],
+  "olderTutorials": {
+    "maxPagesPerSite": 15,
+    "maxPerSite": 4,
+    "maxMinutes": 5,
+    "sites": [
+      { "name": "freeCodeCamp", "sitemaps": ["https://www.freecodecamp.org/news/sitemap-posts.xml"] },
+      { "name": "Real Python", "sitemaps": ["https://realpython.com/sitemap.xml"] },
+      { "name": "Machine Learning Mastery", "sitemaps": ["https://machinelearningmastery.com/sitemap_index.xml", "https://machinelearningmastery.com/sitemap.xml"] }
+    ]
+  },
   "hackerNews": {
     "minPoints": 50,
     "searches": ["LLM", "AI agents", "coding agent", "Claude", "prompt", "evals", "RAG", "MCP server", "embeddings", "Python LLM", "AI automation", "AI code review"],

@@ -26,7 +26,8 @@
   const localDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const show = (iso, options) => new Date(`${iso.slice(0, 10)}T12:00:00`).toLocaleDateString("en-US", options);
   const longDay = (iso) => show(iso, { weekday: "long", month: "long", day: "numeric" });
-  const shortDay = (iso) => show(iso, { month: "short", day: "numeric" });
+  // Tutorials can be from an earlier year, so show the year if it is not the year of the edition.
+  const shortDay = (iso, edition) => show(iso, { month: "short", day: "numeric", ...(iso.slice(0, 4) === edition.slice(0, 4) ? {} : { year: "numeric" }) });
   const mins = (n) => `${Math.round(n)} min`;
 
   // ---------- Memory: ticks and quiz answers stay in this browser ----------
@@ -63,7 +64,7 @@
 
   const band = (id, ...children) => el("section", { class: "band", id }, el("div", { class: "in" }, ...children));
 
-  function card(item, first) {
+  function card(item, first, date) {
     const thumb = el("div", { class: "thumb" }, el("span", {}, item.source));
     if (item.image) {
       const img = el("img", { src: web(item.image), alt: "", loading: "lazy", referrerpolicy: "no-referrer" });
@@ -76,7 +77,7 @@
       thumb,
       el("h3", {}, item.title),
       item.originalTitle && el("p", { class: "was" }, `Original title: ${item.originalTitle}`),
-      el("p", { class: "dim" }, `${item.author}, ${item.updated ? `updated ${shortDay(item.updated)}` : shortDay(item.date)}`),
+      el("p", { class: "dim" }, `${item.author}, ${item.updated ? `updated ${shortDay(item.updated, date)}` : shortDay(item.date, date)}`),
       item.labels?.length ? el("p", { class: "dim labels" }, item.labels.join(" · ")) : null,
       el("p", {}, item.summary),
     );
@@ -128,6 +129,14 @@
         el("details", {}, el("summary", {}, "See the starter code"), codeBox(t.code)),
         el("details", {}, el("summary", {}, "Get a hint"), el("p", {}, t.hint)),
         el("details", {}, el("summary", {}, "See one good solution"), codeBox(t.solutionCode))));
+  }
+
+  /** A short lesson by Claude, only for a week with no beginner tutorial. */
+  function lesson(l) {
+    return band("lesson", el("h2", {}, "Python basics for AI"), el("h3", {}, l.title),
+      el("p", { class: "dim" }, `Written by Claude · ${mins(l.minutes)}`), l.text.map((t) => el("p", {}, t)),
+      el("div", { class: "code" }, codeBox(l.code)), el("p", {}, `Result: ${l.result}`),
+      el("p", {}, link(l.docs, "Read more in the Python documentation")));
   }
 
   function quiz(e) {
@@ -185,7 +194,7 @@
     const newest = e.date === all.at(-1);
     const firstOf = (kind) => e.start.find((s) => s.kind === kind)?.url;
     const cards = (items, note, kind) => (items.length
-      ? [note ? el("p", { class: "dim" }, note) : null, el("div", { class: "cards" }, items.map((i) => card(i, i.url === firstOf(kind))))]
+      ? [note ? el("p", { class: "dim" }, note) : null, el("div", { class: "cards" }, items.map((i) => card(i, i.url === firstOf(kind), e.date)))]
       : [el("p", {}, `No new ${kind} passed the checks today.`)]);
     document.title = `${e.title} – AI learning page`;
     document.getElementById("day").textContent = longDay(e.date);
@@ -197,6 +206,7 @@
         startHere(e)),
       band("videos", el("h2", {}, "Videos"), ...cards(e.videos, e.videoNote, "video")),
       band("articles", el("h2", {}, "Articles"), ...cards(e.articles, e.articleNote, "article")),
+      ...(e.lesson ? [lesson(e.lesson)] : []),
       task(e.task),
       quiz(e),
       band("ideas", el("div", { class: "two" },

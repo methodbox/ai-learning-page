@@ -259,7 +259,10 @@
     "reason": "Two Claude chats play chess through an MCP server in Python. Can be a tutorial.",
     "aiUse": "some_ai",
     "tutorial": true,
-    "topic": "other"
+    "topic": "other",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "free"
   },
   {
     "id": "9ece3ebc280f",
@@ -367,7 +370,10 @@
     "reason": "Builds the program around an agent: tool checks, limits and tests. Public code. Best match for the reader.",
     "tutorial": true,
     "parts": 4,
-    "topic": "automation"
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "TypeScript",
+    "cost": "free"
   },
   {
     "id": "97bfab37764a",
@@ -382,7 +388,10 @@
     "checked": "2026-12-22",
     "reason": "A translator in Next.js with the AI in Chrome. No API cost. Agrees with the Chrome documentation.",
     "tutorial": true,
-    "topic": "development"
+    "topic": "development",
+    "level": "intermediate",
+    "language": "TypeScript",
+    "cost": "free"
   },
   {
     "id": "f59c69db41b9",
@@ -397,7 +406,10 @@
     "checked": "2026-12-22",
     "reason": "Gives a coding agent a browser to test its own work. The last part is about the author's free tool.",
     "tutorial": true,
-    "topic": "development"
+    "topic": "development",
+    "level": "intermediate",
+    "language": "TypeScript",
+    "cost": "free"
   },
   {
     "id": "8e6877c2d081",
@@ -412,7 +424,10 @@
     "checked": "2026-12-22",
     "reason": "A support assistant with the Claude API: history, tools and tests. Agrees with the Claude documentation.",
     "tutorial": true,
-    "topic": "automation"
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "claude-api"
   },
   {
     "id": "4f0f069756e5",
@@ -427,7 +442,10 @@
     "checked": "2026-12-22",
     "reason": "Safe access to an API through MCP. It uses version 1 of the MCP package and says so. Version 2 has different names.",
     "tutorial": true,
-    "topic": "automation"
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "free"
   },
   {
     "id": "15cc97766d70",
@@ -442,7 +460,10 @@
     "checked": "2026-12-22",
     "reason": "Three ways to control the context of a long agent task. Uses Google ADK. Agrees with its documentation.",
     "tutorial": true,
-    "topic": "automation"
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "free-key"
   },
   {
     "id": "d0cc0bfa07c5",
@@ -457,7 +478,10 @@
     "checked": "2026-12-22",
     "reason": "An agent that reads encrypted documents only with permission. A teaching version, and it says so.",
     "tutorial": true,
-    "topic": "other"
+    "topic": "other",
+    "level": "advanced",
+    "language": "Python",
+    "cost": "claude-api"
   },
   {
     "id": "1875fdf8e33e",
@@ -472,7 +496,10 @@
     "checked": "2026-12-22",
     "reason": "How to check a value from a model with fixed code. Uses the author's free package. Narrow example, general lesson.",
     "tutorial": true,
-    "topic": "automation"
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "free"
   },
   {
     "id": "362c9eec9baf",
@@ -521,5 +548,62 @@
     "checked": "2026-12-26",
     "reason": "One repository with shared skills and pointers to the others. The speaker also published the pattern as an article.",
     "topic": "development"
+  },
+  {
+    "id": "4a73ad76a365",
+    "kind": "article",
+    "source": "freeCodeCamp",
+    "title": "How to Use Prompt Engineering and Context Engineering for AI Agents",
+    "url": "https://www.freecodecamp.org/news/how-to-use-prompt-engineering-and-context-engineering-for-ai-agents/",
+    "author": "Darsh Shah",
+    "date": "2026-07-24T00:00:00.000Z",
+    "minutes": 6,
+    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c0cfcdc1-7320-436b-aa9a-7c4f876fe2f2.png",
+    "reason": "Shows how a better prompt and more context change the answer of a local model. Short Python with functions, lists and dictionaries. Needs Ollama. Agrees with the LangChain documentation.",
+    "topic": "python",
+    "level": "beginner",
+    "language": "Python",
+    "cost": "free",
+    "tutorial": true,
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "e3c847f9d605",
+    "kind": "article",
+    "source": "freeCodeCamp",
+    "title": "How to Build Your First Multi-Agent AI System in Python and LangGraph",
+    "url": "https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph/",
+    "author": "Darsh Shah",
+    "date": "2026-07-14T00:00:00.000Z",
+    "minutes": 6,
+    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31f27b0-dc4a-4a64-98d7-eca151b738ce.png",
+    "reason": "Three agents make a study guide, first in plain Python and then with LangGraph. The first version is good for a beginner. Needs Ollama.",
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "free",
+    "parts": 2,
+    "tutorial": true,
+    "checked": "2026-12-26"
+  },
+  {
+    "id": "13b3b3cf5196",
+    "kind": "article",
+    "source": "Real Python",
+    "title": "How to Integrate Local LLMs With Ollama and Python",
+    "url": "https://realpython.com/ollama-python/",
+    "author": "Leodanis Pozo Ramos",
+    "date": "2026-01-21T00:00:00.000Z",
+    "updated": "2026-01-21T00:00:00.000Z",
+    "minutes": 16,
+    "image": "https://files.realpython.com/media/How-to-Integrate-Local-LLMs-With-Ollama-and-Python_Watermarked.835ee5f2672d.jpg",
+    "reason": "Chat, text generation and tool calls with a local model. Agrees with the Ollama documentation. The page shows only the update date.",
+    "topic": "python",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "free",
+    "parts": 2,
+    "tutorial": true,
+    "checked": "2026-12-26"
   }
 ]
