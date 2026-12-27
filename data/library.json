@@ -310,37 +310,6 @@
     "topic": "automation"
   },
   {
-    "id": "26898e3d43a9",
-    "kind": "article",
-    "source": "DEV Community",
-    "title": "Chain-of-Thought Faithfulness: Toggling 'Reasoning Mode' Made One Model 5x More Likely to Follow Its Own Mistakes",
-    "url": "https://dev.to/dj29/chain-of-thought-faithfulness-toggling-reasoning-mode-made-one-model-5x-more-likely-to-follow-39b3",
-    "author": "Dhruv Jani",
-    "date": "2026-09-27T07:59:44Z",
-    "minutes": 5,
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk8etnti3yzklam8s1ep3.png",
-    "checked": "2026-12-22",
-    "reason": "A small test of errors in model reasoning. Close decision: 15 questions only.",
-    "aiUse": "some_ai",
-    "topic": "other"
-  },
-  {
-    "id": "7ae36e902778",
-    "kind": "video",
-    "source": "Jean Lee",
-    "title": "AI Engineer Roadmap Built From Real Job Postings",
-    "url": "https://www.youtube.com/watch?v=Eci8MhJ_h6g",
-    "author": "Jean Lee",
-    "date": "2026-11-23T15:07:09Z",
-    "minutes": 8.9,
-    "image": "https://i.ytimg.com/vi/Eci8MhJ_h6g/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "Skills from 300 job posts, with a sample project. Sponsored.",
-    "sponsored": true,
-    "subscribed": true,
-    "topic": "other"
-  },
-  {
     "id": "051360c800b1",
     "kind": "video",
     "source": "Jean Lee",
@@ -550,24 +519,6 @@
     "topic": "development"
   },
   {
-    "id": "4a73ad76a365",
-    "kind": "article",
-    "source": "freeCodeCamp",
-    "title": "How to Use Prompt Engineering and Context Engineering for AI Agents",
-    "url": "https://www.freecodecamp.org/news/how-to-use-prompt-engineering-and-context-engineering-for-ai-agents/",
-    "author": "Darsh Shah",
-    "date": "2026-07-24T00:00:00.000Z",
-    "minutes": 6,
-    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c0cfcdc1-7320-436b-aa9a-7c4f876fe2f2.png",
-    "reason": "Shows how a better prompt and more context change the answer of a local model. Short Python with functions, lists and dictionaries. Needs Ollama. Agrees with the LangChain documentation.",
-    "topic": "python",
-    "level": "beginner",
-    "language": "Python",
-    "cost": "free",
-    "tutorial": true,
-    "checked": "2026-12-26"
-  },
-  {
     "id": "e3c847f9d605",
     "kind": "article",
     "source": "freeCodeCamp",
@@ -605,5 +556,23 @@
     "parts": 2,
     "tutorial": true,
     "checked": "2026-12-26"
+  },
+  {
+    "id": "343ff2daf48e",
+    "kind": "article",
+    "source": "freeCodeCamp",
+    "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+    "url": "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+    "author": "Tapas Adhikary",
+    "date": "2026-12-22T20:40:57.000Z",
+    "minutes": 15,
+    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3b9f2173-ee5c-4128-8105-317bacedbea9.png",
+    "tutorial": true,
+    "checked": "2026-12-27",
+    "reason": "Checks code from an agent in memory with the TypeScript 7.1 API. Public code. Agrees with the TypeScript announcement.",
+    "topic": "development",
+    "level": "intermediate",
+    "language": "TypeScript",
+    "cost": "free"
   }
 ]

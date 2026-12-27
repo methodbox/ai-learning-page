@@ -60,5 +60,36 @@
     "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-harness-from-scratch-in-typescript/",
     "date": "2026-12-26",
     "part": 2
+  },
+  {
+    "id": "459db0d68635",
+    "url": "https://www.youtube.com/watch?v=oFtTodDCbkE",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "20e5ecd7aca0",
+    "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "7ae36e902778",
+    "url": "https://www.youtube.com/watch?v=Eci8MhJ_h6g",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "46a1a1054e10",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "4a73ad76a365",
+    "url": "https://www.freecodecamp.org/news/how-to-use-prompt-engineering-and-context-engineering-for-ai-agents/",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "5ba5601589c8",
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-harness-from-scratch-in-typescript/",
+    "date": "2026-12-27",
+    "part": 3
   }
 ]
