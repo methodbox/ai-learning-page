@@ -280,21 +280,6 @@
     "topic": "development"
   },
   {
-    "id": "bad367a76340",
-    "kind": "article",
-    "source": "DEV Community",
-    "title": "Don't Write Markdown Files for Your Coding Agent. Write Scripts.",
-    "url": "https://dev.to/dannwaneri/dont-write-markdown-files-for-your-coding-agent-write-scripts-j00",
-    "author": "Daniel Nwaneri",
-    "date": "2026-11-05T11:29:41Z",
-    "minutes": 4,
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F701t0c2zifz0n0n7667t.jpg",
-    "checked": "2026-12-22",
-    "reason": "Change written rules for an agent into scripts and hooks. Close decision: few details.",
-    "aiUse": "some_ai",
-    "topic": "development"
-  },
-  {
     "id": "ca9da60c607e",
     "kind": "article",
     "source": "DEV Community",
@@ -324,25 +309,6 @@
     "sponsored": true,
     "subscribed": true,
     "topic": "other"
-  },
-  {
-    "id": "5ba5601589c8",
-    "kind": "article",
-    "source": "freeCodeCamp",
-    "title": "How to Build an AI Agent Harness from Scratch in TypeScript",
-    "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-harness-from-scratch-in-typescript/",
-    "author": "Gabor Koos",
-    "date": "2026-10-20T09:33:46.000Z",
-    "minutes": 23,
-    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/ba422277-ac91-408c-9022-225002c6213a.png",
-    "checked": "2026-12-22",
-    "reason": "Builds the program around an agent: tool checks, limits and tests. Public code. Best match for the reader.",
-    "tutorial": true,
-    "parts": 4,
-    "topic": "automation",
-    "level": "intermediate",
-    "language": "TypeScript",
-    "cost": "free"
   },
   {
     "id": "97bfab37764a",
@@ -574,5 +540,23 @@
     "level": "intermediate",
     "language": "TypeScript",
     "cost": "free"
+  },
+  {
+    "id": "efa84162b714",
+    "kind": "article",
+    "source": "Real Python",
+    "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+    "url": "https://realpython.com/mcp-vs-api/",
+    "author": "Valerio Maggio",
+    "date": "2026-12-27T14:00:00.000Z",
+    "minutes": 21,
+    "image": "https://files.realpython.com/media/MCP-vs-API_Watermarked.67fb9e30d474.jpg",
+    "tutorial": true,
+    "checked": "2026-12-28",
+    "reason": "Connects one tool to an app in two ways, with and without MCP. Agrees with the documentation for version 2 of the MCP package.",
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "claude-api"
   }
 ]

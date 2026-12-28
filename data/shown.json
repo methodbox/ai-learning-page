@@ -91,5 +91,36 @@
     "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-harness-from-scratch-in-typescript/",
     "date": "2026-12-27",
     "part": 3
+  },
+  {
+    "id": "b2c02cfee981",
+    "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "f2c6572ae943",
+    "url": "https://www.youtube.com/watch?v=RwSXwlyuIpI",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "90e3a755cd2c",
+    "url": "https://www.youtube.com/watch?v=PZLC3WKuvK8",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "bad367a76340",
+    "url": "https://dev.to/dannwaneri/dont-write-markdown-files-for-your-coding-agent-write-scripts-j00",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "5fe8c3b3f929",
+    "url": "https://www.freecodecamp.org/news/how-to-evaluate-ai-agents-with-an-llm-as-a-judge-harness-in-python/",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "5ba5601589c8",
+    "url": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-harness-from-scratch-in-typescript/",
+    "date": "2026-12-28",
+    "part": 4
   }
 ]
