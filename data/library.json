@@ -14,20 +14,6 @@
     "topic": "development"
   },
   {
-    "id": "ba9a590fcb0a",
-    "kind": "video",
-    "source": "AI Engineer",
-    "title": "Why a One-Line Change Can Break Your Whole Stack - Cole Gannaway, Qodo",
-    "url": "https://www.youtube.com/watch?v=YqxpPI7YUjE",
-    "author": "AI Engineer",
-    "date": "2026-10-29T07:00:25Z",
-    "minutes": 14.9,
-    "image": "https://i.ytimg.com/vi/YqxpPI7YUjE/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "Shows how a small data change breaks other clients, and review rules to stop it. Vendor: Qodo.",
-    "topic": "development"
-  },
-  {
     "id": "df89e0074788",
     "kind": "video",
     "source": "AI Engineer",
@@ -199,36 +185,6 @@
     "reason": "When to give work to cheaper models, and what subagents cost.",
     "subscribed": true,
     "topic": "development"
-  },
-  {
-    "id": "be7e80d16dd9",
-    "kind": "video",
-    "source": "AI Edge",
-    "title": "How 5 AI Agents Run My Company While I Sleep",
-    "url": "https://www.youtube.com/watch?v=PL0rKzb-0K0",
-    "author": "AI Edge",
-    "date": "2026-10-15T18:14:19Z",
-    "minutes": 13.6,
-    "image": "https://i.ytimg.com/vi/PL0rKzb-0K0/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "Seven steps to connect Claude agents to Slack.",
-    "subscribed": true,
-    "topic": "automation"
-  },
-  {
-    "id": "3155b5aca52c",
-    "kind": "article",
-    "source": "DEV Community",
-    "title": "Can you prove why your AI declined a customer?",
-    "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-    "author": "Nnamdi Felix Ibe",
-    "date": "2026-12-19T18:19:54Z",
-    "minutes": 4,
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
-    "checked": "2026-12-22",
-    "reason": "What to record when AI makes a decision about a person. Small Python function.",
-    "aiUse": "some_ai",
-    "topic": "other"
   },
   {
     "id": "a1256c26adc9",
@@ -419,24 +375,6 @@
     "cost": "claude-api"
   },
   {
-    "id": "1875fdf8e33e",
-    "kind": "article",
-    "source": "freeCodeCamp",
-    "title": "How to Stop an AI Agent from Inventing Nigerian Postcodes",
-    "url": "https://www.freecodecamp.org/news/how-to-stop-an-ai-agent-from-inventing-nigerian-postcodes/",
-    "author": "Kayode Adeniyi",
-    "date": "2026-10-14T15:32:13.000Z",
-    "minutes": 14,
-    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/fc6aa940-cdca-4307-8416-682b5d660091.png",
-    "checked": "2026-12-22",
-    "reason": "How to check a value from a model with fixed code. Uses the author's free package. Narrow example, general lesson.",
-    "tutorial": true,
-    "topic": "automation",
-    "level": "intermediate",
-    "language": "Python",
-    "cost": "free"
-  },
-  {
     "id": "362c9eec9baf",
     "kind": "video",
     "source": "Dan Martell",
@@ -467,22 +405,6 @@
     "topic": "other",
     "subscribed": true,
     "trusted": true
-  },
-  {
-    "id": "0247398ac06d",
-    "kind": "video",
-    "source": "Matt Pocock",
-    "title": "The Home Repo: The effortless multi-repo agent setup",
-    "url": "https://www.youtube.com/watch?v=hWe-j78vNpc",
-    "author": "Matt Pocock",
-    "date": "2026-11-12T11:55:26Z",
-    "minutes": 8.9,
-    "image": "https://i.ytimg.com/vi/hWe-j78vNpc/maxresdefault.jpg",
-    "trusted": false,
-    "subscribed": false,
-    "checked": "2026-12-26",
-    "reason": "One repository with shared skills and pointers to the others. The speaker also published the pattern as an article.",
-    "topic": "development"
   },
   {
     "id": "e3c847f9d605",
@@ -558,5 +480,21 @@
     "level": "intermediate",
     "language": "Python",
     "cost": "claude-api"
+  },
+  {
+    "id": "96e164e1745c",
+    "kind": "video",
+    "source": "ArjanCodes",
+    "title": "How to Stay in Control When AI Writes Your Code",
+    "url": "https://www.youtube.com/watch?v=xoBm-KUZwHs",
+    "author": "Arjan Egges, ArjanCodes",
+    "date": "2026-11-20T16:00:36Z",
+    "minutes": 20.5,
+    "image": "https://i.ytimg.com/vi/xoBm-KUZwHs/maxresdefault.jpg",
+    "trusted": false,
+    "subscribed": false,
+    "checked": "2026-12-29",
+    "reason": "Three design questions to ask before AI writes code, with a click-tracking example. Long: 20 min.",
+    "topic": "development"
   }
 ]
