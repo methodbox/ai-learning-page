@@ -56,20 +56,6 @@
     "topic": "development"
   },
   {
-    "id": "8b762a80bda3",
-    "kind": "video",
-    "source": "Sam Witteveen",
-    "title": "Unlimited SVG - Every Line is Code",
-    "url": "https://www.youtube.com/watch?v=Fz2aDazr-B4",
-    "author": "Sam Witteveen",
-    "date": "2026-12-06T14:00:13Z",
-    "minutes": 9.2,
-    "image": "https://i.ytimg.com/vi/Fz2aDazr-B4/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "A hands-on test of an image-to-SVG model, with limits and tips. Close decision.",
-    "topic": "other"
-  },
-  {
     "id": "7ca3e87ea2e6",
     "kind": "article",
     "source": "Armin Ronacher",
@@ -127,21 +113,6 @@
     "topic": "development"
   },
   {
-    "id": "f9eb557b5387",
-    "kind": "article",
-    "source": "radaibench.org",
-    "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "author": "Dr Mark Bekhit",
-    "date": "2026-12-09T00:00:00.000Z",
-    "minutes": 8,
-    "image": "https://radaibench.org/og-card.png",
-    "checked": "2026-12-22",
-    "reason": "Shows why a good checklist score can hide bad full results. Named radiologist, public results. Not medical advice.",
-    "via": "Hacker News",
-    "topic": "other"
-  },
-  {
     "id": "6fd639fe2f14",
     "kind": "video",
     "source": "AI Edge",
@@ -185,21 +156,6 @@
     "reason": "When to give work to cheaper models, and what subagents cost.",
     "subscribed": true,
     "topic": "development"
-  },
-  {
-    "id": "a1256c26adc9",
-    "kind": "article",
-    "source": "DEV Community",
-    "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
-    "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
-    "author": "Shubhra Pokhariya",
-    "date": "2026-12-18T15:17:01Z",
-    "minutes": 7,
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png",
-    "checked": "2026-12-22",
-    "reason": "Guardrails for an agent's tools, in JavaScript, with a test that needs no model.",
-    "aiUse": "some_ai",
-    "topic": "automation"
   },
   {
     "id": "2b1e6baae663",
@@ -496,5 +452,39 @@
     "checked": "2026-12-29",
     "reason": "Three design questions to ask before AI writes code, with a click-tracking example. Long: 20 min.",
     "topic": "development"
+  },
+  {
+    "id": "a368d910dd0e",
+    "kind": "video",
+    "source": "ArjanCodes",
+    "title": "Is Ponytail Actually Making Code Better?",
+    "url": "https://www.youtube.com/watch?v=Sfiu7rnLGj0",
+    "author": "Arjan Egges, ArjanCodes",
+    "date": "2026-11-27T16:00:27Z",
+    "minutes": 25.2,
+    "image": "https://i.ytimg.com/vi/Sfiu7rnLGj0/maxresdefault.jpg",
+    "trusted": false,
+    "subscribed": false,
+    "checked": "2026-12-30",
+    "reason": "A test of a tool that makes AI code shorter, and what it can remove by mistake. The tool is public. Long: 25 min.",
+    "topic": "development"
+  },
+  {
+    "id": "ec40f13c1b85",
+    "kind": "article",
+    "source": "freeCodeCamp",
+    "title": "How to Build a Personal Web Research AI Agent with Ollama and Qwen",
+    "url": "https://www.freecodecamp.org/news/build-a-personal-ai-web-research-agent-with-ollama-and-qwen/",
+    "author": "Darsh Shah",
+    "date": "2026-06-26T18:07:10.633Z",
+    "minutes": 7,
+    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/33d0f53f-3eaf-4549-9335-d3a9e356b4f9.png",
+    "tutorial": true,
+    "checked": "2026-12-30",
+    "reason": "A script searches the web and a local model writes a summary. Agrees with the Ollama documentation, which asks for a free account and a key.",
+    "topic": "automation",
+    "level": "intermediate",
+    "language": "Python",
+    "cost": "free-key"
   }
 ]
