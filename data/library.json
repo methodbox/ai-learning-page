@@ -28,20 +28,6 @@
     "topic": "development"
   },
   {
-    "id": "1e20a595663c",
-    "kind": "video",
-    "source": "AI Engineer",
-    "title": "When Running Your Own AI Models Beats Paying for APIs - Steven Latré, imec",
-    "url": "https://www.youtube.com/watch?v=9-Y_oS9OBLc",
-    "author": "AI Engineer",
-    "date": "2026-10-31T08:00:24Z",
-    "minutes": 18.5,
-    "image": "https://i.ytimg.com/vi/9-Y_oS9OBLc/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "Large benchmark of own GPUs against APIs. imec's figures: break-even at 89% to 15% GPU use.",
-    "topic": "other"
-  },
-  {
     "id": "19b4da3de5bc",
     "kind": "video",
     "source": "AI Engineer",
@@ -177,21 +163,6 @@
     "cost": "free"
   },
   {
-    "id": "9ece3ebc280f",
-    "kind": "article",
-    "source": "DEV Community",
-    "title": "What Actually Determines AI Agent Runtime",
-    "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-    "author": "Daniel Nwaneri",
-    "date": "2026-12-09T09:06:38Z",
-    "minutes": 5,
-    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg",
-    "checked": "2026-12-22",
-    "reason": "Measures how long agent tasks take. The paper that it uses agrees.",
-    "aiUse": "some_ai",
-    "topic": "development"
-  },
-  {
     "id": "ca9da60c607e",
     "kind": "article",
     "source": "DEV Community",
@@ -205,22 +176,6 @@
     "reason": "A weekly digest tool in Node.js, with what broke. Very near to this project.",
     "aiUse": "some_ai",
     "topic": "automation"
-  },
-  {
-    "id": "051360c800b1",
-    "kind": "video",
-    "source": "Jean Lee",
-    "title": "How to Go From Software Engineer to AI Engineer in 2026",
-    "url": "https://www.youtube.com/watch?v=apRd42OdRi0",
-    "author": "Jean Lee",
-    "date": "2026-11-04T15:07:21Z",
-    "minutes": 10.7,
-    "image": "https://i.ytimg.com/vi/apRd42OdRi0/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "Skills in order: context, RAG, agents, evals. Close decision. Sponsored.",
-    "sponsored": true,
-    "subscribed": true,
-    "topic": "other"
   },
   {
     "id": "97bfab37764a",
