@@ -28,20 +28,6 @@
     "topic": "development"
   },
   {
-    "id": "19b4da3de5bc",
-    "kind": "video",
-    "source": "AI Engineer",
-    "title": "How Anthropic Merges 30,000 Code Changes a Day - Manish Kapur, Sonar & Addy Osmani, Anthropic",
-    "url": "https://www.youtube.com/watch?v=AnsXWH2_EBU",
-    "author": "AI Engineer",
-    "date": "2026-10-28T23:00:26Z",
-    "minutes": 18.9,
-    "image": "https://i.ytimg.com/vi/AnsXWH2_EBU/maxresdefault.jpg",
-    "checked": "2026-12-22",
-    "reason": "How Anthropic checks agent code. Vendor: Anthropic and Sonar. Their own figures.",
-    "topic": "development"
-  },
-  {
     "id": "7ca3e87ea2e6",
     "kind": "article",
     "source": "Armin Ronacher",
@@ -316,25 +302,6 @@
     "topic": "other",
     "subscribed": true,
     "trusted": true
-  },
-  {
-    "id": "e3c847f9d605",
-    "kind": "article",
-    "source": "freeCodeCamp",
-    "title": "How to Build Your First Multi-Agent AI System in Python and LangGraph",
-    "url": "https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph/",
-    "author": "Darsh Shah",
-    "date": "2026-07-14T00:00:00.000Z",
-    "minutes": 6,
-    "image": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31f27b0-dc4a-4a64-98d7-eca151b738ce.png",
-    "reason": "Three agents make a study guide, first in plain Python and then with LangGraph. The first version is good for a beginner. Needs Ollama.",
-    "topic": "automation",
-    "level": "intermediate",
-    "language": "Python",
-    "cost": "free",
-    "parts": 2,
-    "tutorial": true,
-    "checked": "2026-12-26"
   },
   {
     "id": "13b3b3cf5196",

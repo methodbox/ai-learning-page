@@ -288,5 +288,55 @@
     "id": "b95ac63bbd9e",
     "date": "2026-12-31",
     "result": "remove"
+  },
+  {
+    "id": "679a3fb0d04c",
+    "date": "2027-01-01",
+    "result": "keep"
+  },
+  {
+    "id": "8c36e1ded97f",
+    "date": "2027-01-01",
+    "result": "keep"
+  },
+  {
+    "id": "95f31d3ffc73",
+    "date": "2027-01-01",
+    "result": "remove"
+  },
+  {
+    "id": "fe0670f43739",
+    "date": "2027-01-01",
+    "result": "remove"
+  },
+  {
+    "id": "a338f630c8da",
+    "date": "2027-01-01",
+    "result": "keep"
+  },
+  {
+    "id": "dcdb472b1120",
+    "date": "2027-01-01",
+    "result": "remove"
+  },
+  {
+    "id": "c884460ec18c",
+    "date": "2027-01-01",
+    "result": "remove"
+  },
+  {
+    "id": "f255b78c66f1",
+    "date": "2027-01-01",
+    "result": "remove"
+  },
+  {
+    "id": "87742235fce9",
+    "date": "2027-01-01",
+    "result": "remove"
+  },
+  {
+    "id": "fda900058d02",
+    "date": "2027-01-01",
+    "result": "remove"
   }
 ]

@@ -208,5 +208,31 @@
     "url": "https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph/",
     "date": "2026-12-31",
     "part": 1
+  },
+  {
+    "id": "679a3fb0d04c",
+    "url": "https://www.youtube.com/watch?v=rS36lYuvXQ8",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "8c36e1ded97f",
+    "url": "https://www.youtube.com/watch?v=D_4Rn6uLdQM",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "19b4da3de5bc",
+    "url": "https://www.youtube.com/watch?v=AnsXWH2_EBU",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "a338f630c8da",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e3c847f9d605",
+    "url": "https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph/",
+    "date": "2027-01-01",
+    "part": 2
   }
 ]
