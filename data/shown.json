@@ -234,5 +234,30 @@
     "url": "https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph/",
     "date": "2027-01-01",
     "part": 2
+  },
+  {
+    "id": "df8646c2418a",
+    "url": "https://www.youtube.com/watch?v=ktbAVYsAxpk",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "3fd9b55737e9",
+    "url": "https://www.youtube.com/watch?v=vg3JdjGuJwM",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "362c9eec9baf",
+    "url": "https://www.youtube.com/watch?v=SJywU4UQryQ",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "233f4988e8c3",
+    "url": "https://newsletter.posthog.com/p/decision-models",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "fdb3c1f197ba",
+    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+    "date": "2027-01-02"
   }
 ]

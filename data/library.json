@@ -272,22 +272,6 @@
     "cost": "claude-api"
   },
   {
-    "id": "362c9eec9baf",
-    "kind": "video",
-    "source": "Dan Martell",
-    "title": "How to Build an AI Agent for Every Part of Your Life",
-    "url": "https://www.youtube.com/watch?v=SJywU4UQryQ",
-    "author": "Dan Martell",
-    "date": "2026-10-28T13:00:28Z",
-    "minutes": 27.9,
-    "image": "https://i.ytimg.com/vi/SJywU4UQryQ/maxresdefault.jpg",
-    "checked": null,
-    "reason": "Accepted source. The checks were not applied.",
-    "topic": "automation",
-    "subscribed": true,
-    "trusted": true
-  },
-  {
     "id": "7a8ba40b67c1",
     "kind": "video",
     "source": "Dan Martell",
@@ -408,5 +392,35 @@
     "level": "intermediate",
     "language": "Python",
     "cost": "free-key"
+  },
+  {
+    "id": "0f27ae8ff3a5",
+    "kind": "video",
+    "source": "AI Engineer",
+    "title": "Teach Your AI Agent to Build Products Everyone Can Use - Jemima Abu, CAIS",
+    "url": "https://www.youtube.com/watch?v=YV1x6gCdgQA",
+    "author": "Jemima Abu, CAIS",
+    "date": "2026-11-09T08:00:12Z",
+    "minutes": 14.7,
+    "image": "https://i.ytimg.com/vi/YV1x6gCdgQA/maxresdefault.jpg",
+    "trusted": false,
+    "subscribed": false,
+    "checked": "2027-01-02",
+    "reason": "Four steps to make agents write accessible code, with a small skill. The test is informal, and the speaker says so.",
+    "topic": "development"
+  },
+  {
+    "id": "71794e082557",
+    "kind": "article",
+    "source": "Armin Ronacher",
+    "title": "Agents Don’t Hallucinate",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "author": "Armin Ronacher",
+    "date": "2027-01-01T00:00:00.000Z",
+    "minutes": 7,
+    "image": "https://lucumr.pocoo.org/social/2027-01-01-agents-dont-hallucinate-social.png",
+    "checked": "2027-01-02",
+    "reason": "A test where an agent learns an unknown programming language from error messages. The sessions are public. Close decision: part opinion.",
+    "topic": "development"
   }
 ]
